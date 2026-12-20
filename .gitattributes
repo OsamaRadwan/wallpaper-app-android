@@ -1,0 +1,9 @@
+* text=auto eol=lf
+# Preserve Markdown hard line breaks.
+*.md whitespace=-blank-at-eol
+*.bat text eol=crlf
+*.jar binary
+*.png binary
+*.mp4 binary
+*.apk binary
+*.zip binary

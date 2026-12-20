@@ -1,0 +1,3 @@
+<resources>
+    <bool name="lock_sound_tile_enabled">true</bool>
+</resources>

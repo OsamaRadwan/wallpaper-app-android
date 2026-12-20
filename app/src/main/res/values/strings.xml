@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Wallpaper App</string>
+    <string name="live_desc">Local videos, stills and collections</string>
+    <string name="playback">Wallpaper sound</string>
+    <string name="stop_sound">Stop sound</string>
+    <string name="mute">Mute</string>
+    <string name="resume_sound">Resume sound</string>
+    <string name="lock_sound_tile">Lock sound</string>
+    <string name="tile_setup">Enable in Wallpaper App</string>
+    <string name="tile_unavailable">No eligible Lock video</string>
+</resources>

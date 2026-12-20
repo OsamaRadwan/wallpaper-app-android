@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">خلفيات</string>
+    <string name="live_desc">فيديوهات وصور ومجموعات محلية</string>
+    <string name="playback">صوت الخلفية</string>
+    <string name="stop_sound">إيقاف الصوت</string>
+    <string name="mute">كتم الصوت</string>
+    <string name="resume_sound">استئناف الصوت</string>
+    <string name="lock_sound_tile">صوت القفل</string>
+    <string name="tile_setup">فعّله في تطبيق الخلفيات</string>
+    <string name="tile_unavailable">لا يوجد فيديو قفل مناسب</string>
+</resources>

@@ -1,0 +1,5 @@
+<wallpaper xmlns:android="http://schemas.android.com/apk/res/android"
+    android:thumbnail="@drawable/artwork"
+    android:description="@string/live_desc"
+    android:settingsActivity="studio.offline.wallpaper.MainActivity"
+    android:supportsMultipleDisplays="false" />
